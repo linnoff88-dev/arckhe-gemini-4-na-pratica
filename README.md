@@ -1,43 +1,30 @@
-# Gemini 4 na prêÂ¡tica
+# Gemini 4 na prática
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+[![Gemini 4 na prática](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-gemini-4-na-pratica/guia/)
 
+[PT](README.md) · [EN](README.en.md) · [ES](README.es.md)
 
-[![Gemini 4 na prêÂ¡tica](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/
+## O que é
 
-[PT](README.md) êÂ· [EN](README.en.md) êÂ· [ES](README.es.md)
+O projeto reúne fontes públicas, um comparativo e uma régua de validação para escolher entre Gemini 4 Neon, Argon e Hydrogen em tarefas do seu dia. Você precisa apenas de um navegador para ler o guia.
 
-## O que êÂ©
+[Como começar](https://linnoff88-dev.github.io/arckhe-gemini-4-na-pratica/guia/) · [Leia o comparativo com fontes (em português)](COMPARATIVO.md)
 
-O projeto reêÂºne fontes pêÂºblicas, um comparativo e uma rêÂ©gua de validaêÂ§êÂ£o para escolher entre Gemini 4 Neon, Argon e Hydrogen em tarefas do seu dia. VocêÂª precisa apenas de um navegador para ler o guia.
+[Assista à análise e ao resumo](https://www.youtube.com/watch?v=iP57IDdL7e0) · [Ver o Short no YouTube](https://youtube.com/shorts/WEWkoZKwEcU)
 
-[Como comeêÂ§ar](https://linnoff88-dev.github.io/ êÂ· [Leia o comparativo com fontes (em portuguêÂªs)](COMPARATIVO.md)
+## Teste com algo que você precisa entregar
 
-[Assista êÂ  anêÂ¡lise e ao resumo](https://www.youtube.com/watch?v=iP57IDdL7e0) êÂ· [Ver o Short no YouTube](https://youtube.com/shorts/WEWkoZKwEcU)
+> Use os mesmos comprovantes fictícios nos três modelos. Peça uma tabela com ID, data e valor. Marque duplicatas e itens sem valor. Confira o total e registre o tempo até a entrega validada.
 
-## Teste com algo que vocêÂª precisa entregar
+## Instalação técnica
 
-> Use os mesmos comprovantes fictêÂ­cios nos trêÂªs modelos. PeêÂ§a uma tabela com ID, data e valor. Marque duplicatas e itens sem valor. Confira o total e registre o tempo atêÂ© a entrega validada.
+O guia é HTML estático. Abra o arquivo abaixo em um navegador. O laboratório e o comparativo completo estão em português. [HTML](guia/index.html)
 
-## InstalaêÂ§êÂ£o têÂ©cnica
+## O processo, do início ao fim
 
-O guia êÂ© HTML estêÂ¡tico. Abra o arquivo abaixo em um navegador. O laboratêÂ³rio e o comparativo completo estêÂ£o em portuguêÂªs. [HTML](guia/index.html)
+Dê aos três modelos os mesmos dados, ferramentas e limite de tentativas. Combine antes o que conta como pronto. Some o custo de todas as tentativas e divida apenas pelo número de entregas que passaram.
 
-## O processo, do inêÂ­cio ao fim
-
-DêÂª aos trêÂªs modelos os mesmos dados, ferramentas e limite de tentativas. Combine antes o que conta como pronto. Some o custo de todas as tentativas e divida apenas pelo nêÂºmero de entregas que passaram.
-
-- [LaboratêÂ³rio completo (em portuguêÂªs)](laboratorio/protocolo.md)
+- [Laboratório completo (em português)](laboratorio/protocolo.md)
 - [Baixar planilha CSV](laboratorio/tentativas.csv)
 - [Tarifas publicadas pelo Google](https://aistudio.google.com/docs/pricing)
-- [êÂndice geral de agentes](https://arena.ai/leaderboard/agent)
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+- [Índice geral de agentes](https://arena.ai/leaderboard/agent)
